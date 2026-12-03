@@ -497,7 +497,7 @@ body {
 /* IMPACT */
 .impact-section {
   background: linear-gradient(rgba(25, 30, 18, 0.36), rgba(25, 30, 18, 0.36)),
-    url("assets/impact-bg.jpeg") center / cover no-repeat;
+    url("impact-bg.jpeg") center / cover no-repeat;
   background-color: var(--olive-dark);
   padding: 34px 14px;
   text-align: center;
